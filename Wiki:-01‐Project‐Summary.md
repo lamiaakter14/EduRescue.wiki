@@ -1,57 +1,47 @@
-# EduRescue – Wiki Home (Source of Truth)
+# EduRescue – Portable Project Memory (Repo Wiki)
 
-EduRescue is Bangladesh-এর ২৪/৭ Academic Emergency Platform.
-
-This Wiki is the canonical **Project Wiki / Source of Truth** for:
-- product scope (MVP → V2)
-- user flows
-- architecture (routes, DB schema, APIs)
-- AI roles / master prompts
+This document is the **Portable Project Memory System** for EduRescue.  
+যেকোনো নতুন ChatGPT / AI সহকারীকে শুধু এই ডকটি দেখালেই প্রজেক্টের full context পেয়ে যাবে।
 
 ---
 
-## Quick Start (New ChatGPT / AI Assistant Context)
+## Section 01: Project Summary
 
-Start a new chat and paste this:
+### 1.1 App Name
 
-You are joining an ongoing project.
+**EduRescue** – Bangladesh-এর ২৪/৭ Academic Emergency Platform
 
-This is the Portable Project Memory for my app EduRescue.
-Use this as full project context for all future answers.
-Do NOT re-invent architecture or flows; align with what is written here.
+### 1.2 Goal
 
-[Paste: Section 01–03 from this Wiki + if needed Section 05 Prompts]
+Bangladesh-এর SSC / HSC / University / Job-exam students যেন:
 
-This makes the new chat treat this Wiki as the single source of truth.
+- ২৪/৭ সময়ে **academic emergency** অবস্থায়  
+- দ্রুত **AI first answer** এবং প্রয়োজনে **human expert verified answer** পায়  
+- এক জায়গাতেই problem → solution → saved notes → revision করতে পারে  
 
----
+### 1.3 Target Users
 
-## Pages
+- **Primary:**  
+  - SSC / HSC / University students (Bangladesh, Bangla-first, phone-first)
+- **Secondary:**  
+  - Job exam aspirants  
+  - Subject experts / teachers (as “Experts”)  
+  - Light Admin / Ops user (monitor tickets, manage experts/resources)
 
-- [[01-Project-Summary]]
-- [[02-Features-and-Flows]]
-- [[03-Architecture-and-API]]
-- [[05-Master-Prompts]]
+### 1.4 Problem Statement
 
----
+Students:
 
-## Conventions
+- রাতের বেলা বা exam-এর আগে **panic mode**-এ চলে যায়  
+- Private tutor / coaching সবসময় reachable হয় না  
+- Facebook group / YouTube search করতে করতে সময় নষ্ট হয়  
+- Clear, exam-focused explanation + human verification একসাথে পায় না  
 
-- **Bangla-first, phone-first UX**
-- **AI first answer → Emergency escalation → Expert verified answer**
-- MVP-first, minimal, reliable
+EduRescue solves:
 
----
+- **Panic → AI answer → optional emergency escalation → verified answer**  
+- All within a single, calm, focused interface.  
 
-## UI / Figma Links (placeholder)
+### 1.5 One-line Pitch
 
-NOTE: Replace with your real links & IDs.
-
-- Figma site/prototype: https://edurescue.figma.site/
-- Suggested frames:
-  - Student – AI Assistant (Home)
-  - Student – Emergency Tickets
-  - Student – Notes
-  - Student – Resources
-  - Expert – Inbox
-  - Expert – Conversation & Verify
+> **EduRescue** is a 24/7 academic emergency platform for Bangladeshi students where AI answers first and human experts verify when it really matters.
