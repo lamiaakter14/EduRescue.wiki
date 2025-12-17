@@ -1,9 +1,3 @@
-Wiki: 03-Architecture-and-API
-
-Target: GitHub Wiki page — 03-Architecture-and-API
-
-Markdown:
-
 # EduRescue – Portable Project Memory (Repo Wiki)
 
 This document is the **Portable Project Memory System** for EduRescue.  
